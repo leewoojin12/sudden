@@ -29,6 +29,11 @@
        private final MemberService memberService; // 주입할 필드
        private final MemberRepository memberRepository;
 
+
+
+
+
+
        private final ItemService itemService;
        private final ItemRepository itemRepository;
 
